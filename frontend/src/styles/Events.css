@@ -1,0 +1,10 @@
+.wx-layout {
+    overflow: visible !important;
+}
+
+.wx-sidebar {
+    position: absolute;
+    right: 0;
+    z-index: 10 !important;
+    border-radius: 14px;
+}
